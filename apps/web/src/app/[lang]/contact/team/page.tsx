@@ -15,11 +15,11 @@ export default async function TeamPage({ params }: PageProps<"/[lang]/contact/te
   const team = await getTeam(lang);
   const groups: { id: string; title: string; eyebrow: string; members: TeamMember[] }[] = (
     [
-      { id: "management", eyebrow: "Management", title: d.management, department: "MANAGEMENT" },
+      { id: "management", eyebrow: "President", title: d.management, department: "MANAGEMENT" },
       { id: "office", eyebrow: "Office", title: d.office, department: "OFFICE" },
       { id: "sales", eyebrow: "Sales", title: d.sales, department: "SALES" },
       { id: "technician", eyebrow: "Technician", title: d.technician, department: "TECHNICIAN" },
-      { id: "finance", eyebrow: "Finance", title: d.finance, department: "FINANCE" },
+      { id: "finance", eyebrow: "Accounting Office", title: d.finance, department: "FINANCE" },
       { id: "legal", eyebrow: "Legal", title: d.legal, department: "LEGAL" },
     ] as const
   )

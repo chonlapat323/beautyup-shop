@@ -209,9 +209,9 @@ export const en: Dictionary = {
     lead: "Contact sales representatives and technicians in your area directly.",
     sales: "Sales & BeautyUp team",
     technician: "Technicians",
-    management: "Management",
+    management: "President",
     office: "Office",
-    finance: "Finance & Accounting",
+    finance: "Accounting Office",
     legal: "Legal",
   },
   partner: {
