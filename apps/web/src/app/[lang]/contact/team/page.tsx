@@ -13,10 +13,18 @@ export default async function TeamPage({ params }: PageProps<"/[lang]/contact/te
   const { lang, dict } = await resolveLang(params);
   const d = dict.team;
   const team = await getTeam(lang);
-  const groups: { id: string; title: string; eyebrow: string; members: TeamMember[] }[] = [
-    { id: "sales", eyebrow: "Sales", title: d.sales, members: team.filter((m) => m.department === "SALES") },
-    { id: "technician", eyebrow: "Technician", title: d.technician, members: team.filter((m) => m.department === "TECHNICIAN") },
-  ];
+  const groups: { id: string; title: string; eyebrow: string; members: TeamMember[] }[] = (
+    [
+      { id: "management", eyebrow: "Management", title: d.management, department: "MANAGEMENT" },
+      { id: "office", eyebrow: "Office", title: d.office, department: "OFFICE" },
+      { id: "sales", eyebrow: "Sales", title: d.sales, department: "SALES" },
+      { id: "technician", eyebrow: "Technician", title: d.technician, department: "TECHNICIAN" },
+      { id: "finance", eyebrow: "Finance", title: d.finance, department: "FINANCE" },
+      { id: "legal", eyebrow: "Legal", title: d.legal, department: "LEGAL" },
+    ] as const
+  )
+    .map(({ department, ...g }) => ({ ...g, members: team.filter((m) => m.department === department) }))
+    .filter((g) => g.members.length > 0);
 
   return (
     <>

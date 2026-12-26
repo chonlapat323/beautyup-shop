@@ -220,7 +220,7 @@ export interface ForumTopic extends Omit<ForumTopicSummary, "excerpt" | "image" 
 export interface TeamMember {
   name: string;
   position: string;
-  department: "SALES" | "TECHNICIAN" | "FINANCE" | "LEGAL";
+  department: "MANAGEMENT" | "OFFICE" | "SALES" | "TECHNICIAN" | "FINANCE" | "LEGAL";
   phone?: string;
   lineId?: string;
   photoUrl?: string;

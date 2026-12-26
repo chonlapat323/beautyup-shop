@@ -1,0 +1,3 @@
+-- AlterEnum
+ALTER TYPE "Department" ADD VALUE 'MANAGEMENT';
+ALTER TYPE "Department" ADD VALUE 'OFFICE';

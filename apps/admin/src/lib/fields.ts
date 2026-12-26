@@ -47,6 +47,8 @@ export const regionLabels: Record<string, string> = {
 };
 export const postTypeLabels: Record<string, string> = { ARTICLE: "บทความ", ACTIVITY: "กิจกรรม" };
 export const departmentLabels: Record<string, string> = {
+  MANAGEMENT: "ฝ่ายบริหาร",
+  OFFICE: "ฝ่ายออฟฟิศ",
   SALES: "ฝ่ายขาย",
   TECHNICIAN: "ฝ่ายเทคนิค",
   FINANCE: "การเงินและบัญชี",

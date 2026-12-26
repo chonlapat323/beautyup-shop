@@ -42,6 +42,8 @@ enum Department {
   TECHNICIAN
   FINANCE
   LEGAL
+  MANAGEMENT
+  OFFICE
 }
 
 enum InquiryType {
